@@ -1,15 +1,15 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="google-site-verification" content="1CK5Z9IpcG3yPXNWjqCqB1Bm60qXGKoqaM8OrMJDGM0" /><meta name="theme-color" content="#f7f5ef"><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon192.png"><link rel="apple-touch-icon" href="./icon192.png"><script defer src="./awqal-config.js?v=11"></script><script>
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="google-site-verification" content="1CK5Z9IpcG3yPXNWjqCqB1Bm60qXGKoqaM8OrMJDGM0" /><meta name="theme-color" content="#f7f5ef"><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon192.png"><link rel="apple-touch-icon" href="./icon192.png"><script type="importmap">{"imports":{"./index-XxdXbG_V.js":"./index-Fast27a1.js","./main-BcRh4JGg.js":"./main-Sync27a1.js"}}</script><script defer src="./awqal-config.js?v=11"></script><script>
    try{
-    let returning=!!(location.hash||location.search||sessionStorage.getItem('awqal.local.session.v1'))
+    let returning=!!(location.hash||[...new URLSearchParams(location.search).keys()].some(key=>!/^(utm_.*|fbclid|gclid|igshid|ref|wbraid|gbraid)$/i.test(key))||sessionStorage.getItem('awqal.local.session.v1'))
     for(let i=0;!returning&&i<localStorage.length;i++)returning=/^sb-.*-auth-token/.test(localStorage.key(i)||'')
-    if(returning)for(const file of ["./main-DfTPypXS.css","./supabase-YkQwlufn.js","./main-BcRh4JGg.js"]){
+    const boot=document.createElement("link");boot.rel="modulepreload";boot.crossOrigin="anonymous";boot.href=HTMLScriptElement.supports?.("importmap")?"./index-Fast27a1.js":"./index-XxdXbG_V.js";document.head.append(boot);if(returning)for(const file of ["./main-DfTPypXS.css","./supabase-YkQwlufn.js",HTMLScriptElement.supports?.("importmap")?"./main-Sync27a1.js":"./main-BcRh4JGg.js"]){
      const link=document.createElement('link')
      link.href=file;link.crossOrigin='anonymous'
      if(file.endsWith('.css')){link.rel='preload';link.as='style'}else link.rel='modulepreload'
      document.head.append(link)
     }
    }catch{}
-   </script><title>Awqal · UTME practice</title>  <script type="module" crossorigin src="./index-XxdXbG_V.js"></script>
+   </script><title>Awqal · UTME practice</title>  <script type="module">import "./index-XxdXbG_V.js"</script>
   <link rel="modulepreload" crossorigin href="./react-wnQbL4Mc.js">
   <link rel="stylesheet" crossorigin href="./index-Dyj7M0M3.css">
 </head><body style="margin:0"><div id="root"><div role="status" style="padding:32px 5%;font:600 18px system-ui;color:#3049e8">Loading Awqal…</div></div></body></html>
